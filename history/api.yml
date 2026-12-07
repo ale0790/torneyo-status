@@ -1,7 +1,7 @@
 url: https://app.torneyo.com/actuator/health
 status: up
 code: 200
-responseTime: 724
-lastUpdated: 2026-12-06T03:39:22.506Z
+responseTime: 527
+lastUpdated: 2026-12-07T03:57:15.026Z
 startTime: 2026-08-17T23:17:00.791Z
 generator: Upptime <https://github.com/upptime/upptime>
